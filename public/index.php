@@ -2,9 +2,9 @@
 session_start();
 
 if (isset($_SESSION['user_id'])) {
-    header('Location: dashboard.php');
+    header('Location: /vbms/public/dashboard.php');
     exit;
 }
 
-header('Location: login.php');
+header('Location: /vbms/public/login.php');
 exit;

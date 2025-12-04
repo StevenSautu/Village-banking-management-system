@@ -7,7 +7,9 @@ function requireRole($allowedRoles) {
     $userRole = getUserRole();
     
     if (!in_array($userRole, $allowedRoles)) {
-        die('Access denied. You do not have permission to access this page.');
+        $_SESSION['error'] = 'Access denied. You do not have permission to access this page.';
+        header('Location: /vbms/public/dashboard.php');
+        exit;
     }
 }
 

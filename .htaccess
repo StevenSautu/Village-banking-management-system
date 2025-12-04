@@ -1,16 +1,12 @@
-RewriteEngine On
+DirectoryIndex public/index.php
 
-# Redirect to public folder if accessing root
-RewriteCond %{REQUEST_URI} !^/public/
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ public/$1 [L]
+# VBMS: .htaccess intentionally kept minimal.
+# All other access control and rewrites are handled by the server/WAMP configuration.
 
-# Security - Hide sensitive directories
-Options -Indexes
+# # Security - Hide directory listings
+# Options -Indexes
 
-# Prevent access to config files
-<FilesMatch "^(config|\.env|\.git)">
-    Order allow,deny
-    Deny from all
-</FilesMatch>
+# # Prevent access to sensitive dot files
+# <FilesMatch "^(\.env|\.git)">
+#     Require all denied
+# </FilesMatch>
