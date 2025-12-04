@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --burnt-tangerine: #F13225;
+  --alabaster-grey: #EAE9E5;
+  --bright-fern: #62B146;
+
+  --burnt-tangerine-hsl: hsla(4, 88%, 55%, 1);
+  --alabaster-grey-hsl: hsla(48, 11%, 91%, 1);
+  --bright-fern-hsl: hsla(104, 43%, 48%, 1);
+
+  --burnt-tangerine-rgb: rgba(241, 50, 37, 1);
+  --alabaster-grey-rgb: rgba(234, 233, 229, 1);
+  --bright-fern-rgb: rgba(98, 177, 70, 1);
+
+  --font-primary: 'Inter';
+}
